@@ -1,0 +1,14 @@
+# Credenciais locais
+db.properties
+
+# Arquivos compilados
+build/
+dist/
+*.class
+
+# Configurações privadas do NetBeans
+nbproject/private/
+
+# Arquivos temporários
+*.log
+*.tmp
